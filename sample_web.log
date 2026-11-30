@@ -1,0 +1,5 @@
+192.168.1.20 - - [09/Nov/2026:10:01:12] "GET /login.php?user=admin&pass=1234 HTTP/1.1" 200
+10.0.2.3 - - [09/Nov/2026:10:02:30] "GET /login.php?user=admin' OR '1'='1 HTTP/1.1" 200
+10.0.2.3 - - [09/Nov/2026:10:03:05] "GET /products.php?id=5 UNION SELECT 1,user(),version()-- - HTTP/1.1" 500
+192.168.1.20 - - [09/Nov/2026:10:04:00] "GET /about.php HTTP/1.1" 200
+10.0.2.3 - - [09/Nov/2026:10:05:44] "GET /login.php?user=admin'-- HTTP/1.1" 200

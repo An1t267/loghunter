@@ -1,0 +1,8 @@
+Nov 09 10:15:01 server sshd[2101]: Failed password for labuser from 10.0.2.3 port 49108 ssh2
+Nov 09 10:15:02 server sshd[2102]: Failed password for labuser from 10.0.2.3 port 49110 ssh2
+Nov 09 10:15:02 server sshd[2103]: Failed password for labuser from 10.0.2.3 port 49112 ssh2
+Nov 09 10:15:03 server sshd[2104]: Failed password for labuser from 10.0.2.3 port 49114 ssh2
+Nov 09 10:15:03 server sshd[2105]: Accepted password for labuser from 10.0.2.3 port 49120 ssh2
+Nov 09 11:02:44 server sshd[3001]: Accepted password for admin from 192.168.1.50 port 51000 ssh2
+Nov 09 11:30:10 server useradd[4001]: new user: name=hacker, UID=1002, GID=1002, home=/home/hacker, shell=/bin/bash
+Nov 09 11:30:11 server usermod[4002]: add 'hacker' to group 'sudo'
